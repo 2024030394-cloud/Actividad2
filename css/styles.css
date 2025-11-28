@@ -1,0 +1,180 @@
+
+/* styles.css — externo en css/ */
+:root{
+  --accent: #1e90ff;
+  --dark: #222;
+  --muted: #666;
+  --bg: #fafafa;
+  --pad: 1rem;
+  --container-width: 1000px;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  color:var(--dark);
+  background:var(--bg);
+  line-height:1.4;
+}
+
+.container{
+  max-width:var(--container-width);
+  margin:0 auto;
+  padding:0 1rem;
+}
+
+/* Header */
+.site-header{
+  background:#fff;
+  border-bottom:1px solid #e6e6e6;
+}
+.site-header .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0.75rem 0;
+}
+.logo{font-weight:700; text-decoration:none; color:var(--dark)}
+.logo .marca{color:var(--accent)}
+
+/* Nav */
+.main-nav ul{list-style:none; margin:0; padding:0; display:flex; gap:1rem}
+.main-nav a{color:var(--muted); text-decoration:none; padding:0.25rem 0.5rem}
+.main-nav a:hover, .main-nav a.active{color:var(--dark)}
+
+/* Hero */
+.hero{background:white; padding:2rem 0; margin-bottom:1rem; border-bottom:1px solid #eee}
+.hero .lead{color:var(--muted); margin-top:0.5rem}
+.boton-principal{
+  display:inline-block;
+  padding:0.6rem 1rem;
+  border-radius:6px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  margin-top:0.75rem;
+}
+
+/* Productos */
+.productos-lista{list-style:none; padding:0; margin:0; display:flex; gap:1rem; flex-wrap:wrap}
+.producto-card, .producto{background:#fff; padding:1rem; border:1px solid #eee; border-radius:8px; width:calc(33% - 0.66rem)}
+.producto-card img, .producto img{width:100%; height:150px; object-fit:cover; border-radius:6px}
+.precio{font-weight:700; margin:0.5rem 0}
+
+/* Grid responsive */
+.productos-grid{display:flex; gap:1rem; flex-wrap:wrap}
+.producto{flex:1 1 calc(33% - 1rem)}
+
+/* Form */
+.form-contacto{display:grid; gap:0.5rem; max-width:600px}
+.form-contacto input, .form-contacto textarea, .form-filtro input, .form-filtro select{padding:0.5rem; border:1px solid #ddd; border-radius:6px}
+.form-filtro{display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#fff; border-top:1px solid #e6e6e6; padding:1rem 0; margin-top:2rem}
+.site-footer p{margin:0}
+
+/* Utilities */
+.lead{font-size:1.05rem}
+.sr-only{position:absolute; left:-9999px}
+@media (max-width:800px){
+  .producto-card, .producto{width:100%; flex-basis:100%}
+  .main-nav ul{gap:0.5rem}
+}
+
+/* Hover elegante para imágenes */
+.producto-card img,
+.producto img {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  border-radius: 8px;
+}
+
+/* Cuando pasa el mouse encima */
+.producto-card img:hover,
+.producto img:hover {
+  transform: scale(1.15);  /* Crece */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.20); /* Sombra elegante */
+}
+
+/* Opcional: suelta un efecto suave al quitar el mouse */
+.producto-card img:active,
+.producto img:active {
+  transform: scale(0.97); /* Se reduce un poco cuando clicas */
+}
+
+.producto-card img,
+.producto img {
+  width: 100%;
+  height: auto; /* Se adapta al tamaño de su contenedor */
+  object-fit: cover; /* Mantiene proporción y rellena el contenedor */
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  border-radius: 8px;
+}
+
+/* Cuando pasa el mouse encima */
+.producto-card img:hover,
+.producto img:hover {
+  transform: scale(1.15);  /* Crece */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.20);
+}
+
+/* Opcional: efecto al hacer click */
+.producto-card img:active,
+.producto img:active {
+  transform: scale(0.97);
+}
+
+/* ===== GRID RESPONSIVO ===== */
+.productos-lista,
+.productos-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.producto-card,
+.producto {
+  width: 100%;
+  flex: unset; /* Elimina flex viejo */
+}
+
+/* Ajustes en tarjetas */
+.producto-card,
+.producto {
+  padding: 1rem;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* ===== TIPOS DE DISPOSITIVOS ===== */
+
+/* Móviles pequeños */
+@media (max-width: 600px) {
+  .producto-card img,
+  .producto img {
+    height: 180px; /* Un poco más alto para que se vea bien */
+  }
+
+  .boton-principal {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 900px) {
+  .producto-card img,
+  .producto img {
+    height: 200px;
+  }
+}
+
+/* Pantallas grandes */
+@media (min-width: 901px) {
+  .producto-card img,
+  .producto img {
+    height: 220px;
+  }
+}

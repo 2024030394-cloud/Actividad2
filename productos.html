@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suplementos Pro — Productos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+    <link rel="shortcut icon" href="img/icono.ico" type="image/x-icon">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Suplementos <span class="marca">Pro</span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html" class="active">Productos</a></li>
+          <li><a href="acerca.html">Acerca</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Catálogo de productos</h1>
+    <p class="lead">Busca por categoría o usa el filtro para encontrar lo que necesitas.</p>
+
+    <section class="filtros" aria-label="Filtros de búsqueda">
+      <form class="form-filtro" action="#" method="get" onsubmit="return false;">
+        <label for="buscar">Buscar:</label>
+        <input id="buscar" name="buscar" type="search" placeholder="Proteína, creatina..." />
+        <label for="categoria">Categoría:</label>
+        <select id="categoria" name="categoria">
+          <option value="">-- Todas --</option>
+          <option value="proteinas">Proteínas</option>
+          <option value="creatina">Creatina</option>
+          <option value="aminoacidos">Aminoácidos</option>
+        </select>
+        <button class="boton-secundario" type="submit">Filtrar</button>
+      </form>
+    </section>
+
+    <section class="productos-grid" aria-labelledby="grid-title">
+      <h2 id="grid-title" class="sr-only">Productos</h2>
+
+      <article class="producto">
+        <img src="img/proteina.jpg" alt="Proteína whey 1 kg" />
+        <h3>Proteína Whey 1kg</h3>
+        <p class="precio">$699.00</p>
+        <p>Concentrado de suero aislado y concentrado.</p>
+        <a class="boton-principal" href="contacto.html">Comprar / Consultar</a>
+      </article>
+
+      <article class="producto">
+        <img src="img/creatina.jpg" alt="Creatina monohidrato" />
+        <h3>Creatina Monohidrato 300g</h3>
+        <p class="precio">$349.00</p>
+        <p>Mejora fuerza y sprint.</p>
+        <a class="boton-principal" href="contacto.html">Comprar / Consultar</a>
+      </article>
+
+      <article class="producto">
+        <img src="img/bcaa.jpg" alt="BCAA 2:1:1" />
+        <h3>BCAA 2:1:1 200g</h3>
+        <p class="precio">$299.00</p>
+        <p>Recuperación y mantenimiento muscular.</p>
+        <a class="boton-principal" href="contacto.html">Comprar / Consultar</a>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Suplementos Pro.</p>
+    </div>
+  </footer>
+</body>
+</html>

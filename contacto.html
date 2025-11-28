@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suplementos Pro — Contacto</title>
+  <link rel="stylesheet" href="css/styles.css" />
+    <link rel="shortcut icon" href="img/icono.ico" type="image/x-icon">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Suplementos <span class="marca">Pro</span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="acerca.html">Acerca</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Contacto</h1>
+    <p class="lead">¿Tienes dudas? Escríbenos y te respondemos en 24–48 h.</p>
+
+    <section class="contacto-form" aria-labelledby="form-title">
+      <h2 id="form-title" class="sr-only">Formulario de contacto</h2>
+      <form action="#" method="post" class="form-contacto" onsubmit="alert('Formulario de ejemplo — no envía datos.'); return false;">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required />
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required />
+
+        <label for="asunto">Asunto</label>
+        <input id="asunto" name="asunto" type="text" />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+        <button class="boton-principal" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="contacto-info">
+      <h2>Información</h2>
+      <p>Tel: 55-1234-5678</p>
+      <p>Email: ventas@suplementospro.mx</p>
+      <p>Dirección: Av. Ejemplo 123, Ciudad</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Suplementos Pro.</p>
+    </div>
+  </footer>
+</body>
+</html>
